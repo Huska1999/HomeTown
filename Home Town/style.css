@@ -1,0 +1,83 @@
+body {
+  text-align: center;
+  margin: 0;              /* removes default browser body margin */
+  padding: 0;             /* removes any padding */
+}
+
+/* Hero section */
+.hero {
+  background-image: url('mog.jpg');
+  background-size: cover;          
+  background-position: center;     
+  background-repeat: no-repeat;    
+  height: 400px;                   
+  text-align: center;              
+  color: white;                    
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+}
+
+.hero-text h1 {
+  background-color: #023e8a;
+  border: 1px solid #a2d2ff;
+  border-radius: 5px;
+  padding: 10px 10px; 
+  text-align: center;
+  display: block;  
+  width: 235px;      
+  margin: 0 auto;
+}
+
+.hero-text h3 {
+  background-color: #003049;
+  border: 1px solid #023e8a;
+  border-radius: 5px;
+  padding: 10px 30px; 
+  text-align: center;
+  display: inline-block;  
+}
+
+/* Activities section */
+.activities {
+  background-color: #f5ebe0;
+  margin: 0;                /* ✅ removes white gap above */
+  padding: 40px 0;          /* internal spacing only */
+}
+
+.activities h2 {
+  margin-top: 10px;         /* ✅ moves heading slightly down from border */
+  margin-bottom: 30px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #333;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.im {
+  border-radius: 50%;
+}
+
+/* Guide section */
+.prof {
+  width: 150px;
+}
+
+.guide {
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  width: 400px;
+  margin: 30px auto;       /* combines margin-top & centering */
+  text-align: center;
+  background: #ddebf8;
+  color: #2b2839;
+  border-bottom: 6px solid #d8cefe;
+}
